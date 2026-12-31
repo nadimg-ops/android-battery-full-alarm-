@@ -1,19 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent" android:layout_height="match_parent"
-    android:orientation="vertical" android:gravity="center" android:padding="28dp"
     android:background="#101114">
-    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:text="BATTERY ALARM" android:textColor="#FFFFFF" android:textSize="13sp"
-        android:letterSpacing="0.18" android:layout_marginBottom="18dp"/>
-    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:text="95%" android:textColor="#FFFFFF" android:textSize="64sp"
-        android:textStyle="bold"/>
-    <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:text="Monitoring is off" android:textColor="#A9ABB2" android:textSize="16sp"
-        android:layout_marginTop="12dp" android:layout_marginBottom="36dp"/>
-    <Button android:id="@+id/start" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:text="Start monitoring" />
-    <Button android:id="@+id/stop" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:text="Stop monitoring" android:layout_marginTop="12dp"/>
-</LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal" android:padding="28dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ANDROID DEVELOPER TOOLKIT" android:textColor="#FFFFFF" android:textSize="13sp"
+            android:letterSpacing="0.12" android:layout_marginBottom="18dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="95%" android:textColor="#FFFFFF" android:textSize="64sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Monitoring is off" android:textColor="#A9ABB2" android:textSize="16sp"
+            android:layout_marginTop="12dp" android:layout_marginBottom="24dp"/>
+        <TextView android:id="@+id/details" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#E5E5E8" android:textSize="14sp" android:lineSpacingExtra="6dp"
+            android:padding="16dp" android:background="#202126" android:layout_marginBottom="24dp"/>
+        <Button android:id="@+id/start" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Start monitoring"/>
+        <Button android:id="@+id/stop" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Stop monitoring" android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</ScrollView>

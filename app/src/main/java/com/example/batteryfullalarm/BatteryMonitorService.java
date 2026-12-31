@@ -49,7 +49,11 @@ public class BatteryMonitorService extends Service {
         createChannel();
         IntentFilter filter = new IntentFilter(Intent.ACTION_BATTERY_CHANGED);
         filter.addAction(Intent.ACTION_POWER_DISCONNECTED);
-        registerReceiver(batteryReceiver, filter);
+        if (Build.VERSION.SDK_INT >= 33) {
+            registerReceiver(batteryReceiver, filter, Context.RECEIVER_NOT_EXPORTED);
+        } else {
+            registerReceiver(batteryReceiver, filter);
+        }
         startForeground(NOTIFICATION_ID, buildNotification("Monitoring while charging · alert at 95%"));
     }
 
